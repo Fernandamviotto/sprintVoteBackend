@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="SprintVote.Api/SprintVote.Api.csproj" />
+  <Project Path="SprintVote.Application/SprintVote.Application.csproj" />
+  <Project Path="SprintVote.Domain/SprintVote.Domain.csproj" />
+  <Project Path="SprintVote.Infrastructure/SprintVote.Infrastructure.csproj" />
+  <Project Path="SprintVote.Tests/SprintVote.Tests.csproj" />
+</Solution>
